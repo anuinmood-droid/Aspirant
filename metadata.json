@@ -1,0 +1,7 @@
+{
+  "name": "AspirantPro: UPSC Mastery Suite",
+  "description": "A comprehensive, AI-powered study companion for UPSC aspirants featuring smart scheduling, syllabus tracking, revision management, and personal well-being modules.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
